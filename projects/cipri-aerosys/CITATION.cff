@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use CIPRI AEROSYS in academic work, cite the software and record the exact release and configuration."
+title: "CIPRI AEROSYS: Fixed-Wing Research Simulation Framework"
+version: 2.0.0
+date-released: 2026-12-03
+type: software
+authors:
+  - name: "CIPRI AEROSYS Project"
+license: MIT

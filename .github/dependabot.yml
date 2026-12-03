@@ -1,0 +1,23 @@
+version: 2
+updates:
+  - package-ecosystem: "pip"
+    directory: "/projects/cipri-aerosys"
+    schedule: { interval: "monthly" }
+  - package-ecosystem: "pip"
+    directory: "/projects/cipri-cloud"
+    schedule: { interval: "monthly" }
+  - package-ecosystem: "pip"
+    directory: "/projects/cipri-intelligence"
+    schedule: { interval: "monthly" }
+  - package-ecosystem: "pip"
+    directory: "/projects/cipri-sentinel/backend"
+    schedule: { interval: "monthly" }
+  - package-ecosystem: "npm"
+    directory: "/projects/cipri-sentinel/frontend"
+    schedule: { interval: "monthly" }
+  - package-ecosystem: "gradle"
+    directory: "/projects/cipri-mobile"
+    schedule: { interval: "monthly" }
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule: { interval: "monthly" }

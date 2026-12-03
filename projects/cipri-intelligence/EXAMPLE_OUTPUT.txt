@@ -1,0 +1,8 @@
+Accuracy: 0.9860
+ROC-AUC:  0.9977
+Train/test: 426/143
+              precision    recall  f1-score   support
+
+   malignant       0.98      0.98      0.98        53
+      benign       0.99      0.99      0.99        90
+

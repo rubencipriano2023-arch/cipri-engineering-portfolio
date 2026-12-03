@@ -1,0 +1,40 @@
+aircraft:
+  mass_kg: 12.0
+  wing_area_m2: 0.8
+  span_m: 2.4
+  chord_m: 0.34
+  ixx: 1.2
+  iyy: 1.8
+  izz: 2.6
+  max_thrust_n: 42.0
+  max_bank_deg: 30.0
+  max_pitch_deg: 18.0
+  max_surface_deg: 20.0
+  min_speed_mps: 12.0
+  max_speed_mps: 30.0
+  actuator_tau_s: 0.18
+simulation:
+  dt_s: 0.01
+  duration_s: 80.0
+  initial_north_m: 0.0
+  initial_east_m: 0.0
+  initial_altitude_m: 120.0
+  initial_speed_mps: 20.0
+  initial_roll_deg: 0.0
+  initial_pitch_deg: 0.0
+  initial_heading_deg: 0.0
+  target_altitude_m: 120.0
+  target_speed_mps: 20.0
+  waypoint_radius_m: 90.0
+  random_seed: 7
+  gps_sigma_m: 1.0
+  altitude_sigma_m: 0.5
+  airspeed_sigma_mps: 0.15
+  heading_sigma_deg: 0.3
+mission:
+  waypoints_ne_m:
+    - [0, 0]
+    - [350, 0]
+    - [350, 350]
+    - [0, 350]
+    - [0, 0]
