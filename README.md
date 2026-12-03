@@ -38,7 +38,7 @@ Requirements depend on the project. For Python projects, use Python 3.11 or newe
 
 ```bash
 # Clone after creating the GitHub repository
- git clone https://github.com/YOUR-USERNAME/cipri-engineering-portfolio.git
+ git clone https://github.com/rubencipriano2023-arch/cipri-engineering-portfolio.git
  cd cipri-engineering-portfolio
 
 # Run the Python test suites (dependencies must be installed per project)
