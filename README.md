@@ -1,3 +1,14 @@
+
+<p align="center">
+  <img
+    src="assets/cipri-engineering-banner.png"
+    alt="CIPRI Engineering Portfolio"
+    width="100%"
+  />
+</p>
+
+---
+
 # CIPRI Engineering Portfolio
 
 **Software engineering · Cybersecurity · Robotics simulation · Mobile · Applied AI**
